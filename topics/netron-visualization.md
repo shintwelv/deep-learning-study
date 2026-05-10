@@ -61,6 +61,7 @@ Netron can help you spot "Red Flags" in a model:
 ## Related Documents
 - [[computation-graphs-and-ops]]
 - [[tensors-and-memory-layout]]
+- [[matmul-and-fully-connected]]
 
 ## Related Topics
 - #ModelInspection

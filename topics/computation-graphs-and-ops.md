@@ -37,6 +37,7 @@ In C++ SDKs, the inference engine (LiteRT, ONNX Runtime) acts as a **Graph Execu
 ## Related Documents
 - [[what-is-deep-learning]]
 - [[tensors-and-memory-layout]]
+- [[matmul-and-fully-connected]]
 
 ## Related Topics
 - #Operators

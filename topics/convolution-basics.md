@@ -61,6 +61,7 @@ Convolutions involve **billions** of multiplications. This is why your SDK needs
 - [[what-is-deep-learning]]
 - [[tensors-and-memory-layout]]
 - [[computation-graphs-and-ops]]
+- [[matmul-and-fully-connected]]
 
 ## Related Topics
 - #CNN
